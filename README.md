@@ -145,7 +145,7 @@ software.
 ## ☕ Support
 
 If USB Audio 360 brought sound to your Xbox 360's screen or headphones, you can
-[buy me a coffee](https://buymeacoffee.com/BMC_USERNAME). Thank you!
+[buy me a coffee](https://buymeacoffee.com/marcusisdahl). Thank you!
 
 ## 📄 License
 
