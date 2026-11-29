@@ -142,11 +142,24 @@ maintainer. AI-generated code can contain subtle errors; contributors and
 users should audit the source and treat native kernel plugins as high-risk
 software.
 
-## License
+## ☕ Support
 
-USB Audio 360 is licensed under GPL-3.0-or-later. The PowerPC detour code is
-derived from GPL-licensed work; see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+If USB Audio 360 brought sound to your Xbox 360's screen or headphones, you can
+[buy me a coffee](https://buymeacoffee.com/BMC_USERNAME). Thank you!
+
+## 📄 License
+
+GNU General Public License v3.0 or later, see [LICENSE](LICENSE), with an
+[extra permission](LICENSE-XDK-EXCEPTION.md) to link the plugin against the
+Xbox 360 SDK's libraries. The PowerPC detour code in `src/detour.*` is derived
+from iMoD1998's Detours V3.1 and keeps its GPL-3.0 license; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No Microsoft code, firmware
+or Xbox 360 SDK files are included.
+
+Not affiliated with or endorsed by Microsoft. Xbox and Xbox 360 are trademarks
+of Microsoft. This plugin hooks the console's kernel to take over USB audio
+devices, Guide controls and headset input; use it at your own risk, and read
+the [warning](#warning) first.
 
 Build and development instructions are available in
 [BUILDING.md](BUILDING.md).
